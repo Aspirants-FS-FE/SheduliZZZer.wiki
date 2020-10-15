@@ -11,6 +11,10 @@
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/base_template_module)
 
+## Состав шаблонов
+
+[Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/template_content)
+
 ## Логика работы с приложением
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/logic)
