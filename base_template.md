@@ -1,3 +1,5 @@
+[Home](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki)
+
 # Основные шаблоны:
 
 * Главная
