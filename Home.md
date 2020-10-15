@@ -1,4 +1,4 @@
-## Функциональные требования к фронтенд и бэкэнд часятм
+## Функциональные требования к фронтенд и бэкэнд частям
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/functional)
 
 ## Проект макета в Фмгме
@@ -7,7 +7,7 @@
 ## Основные шаблоны:
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/base_template)
 
-## ЛОгика работы с приложением
+## Логика работы с приложением
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/logic)
 
