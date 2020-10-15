@@ -19,6 +19,8 @@
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/logic)
 
-## Вот на что ориентируемся в плане дизайна![interface design](https://github.com/Aspirants-FS-FE/supporting/blob/master/screenshot.png)
+## Вот на что ориентируемся в плане дизайна
+
+![interface design](https://github.com/Aspirants-FS-FE/supporting/blob/master/screenshot.png)
 
 
