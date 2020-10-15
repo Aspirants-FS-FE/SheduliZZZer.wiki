@@ -7,4 +7,8 @@
 ## Основные шаблоны:
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/base_template)
 
+## ЛОгика работы с приложением
+
+[Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/logic)
+
 
