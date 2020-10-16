@@ -15,6 +15,10 @@
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/template_content)
 
+## Описания форм
+
+[Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/forms)
+
 ## Логика работы с приложением
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/logic)
