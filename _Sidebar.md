@@ -5,4 +5,5 @@
 * [Шаблоны](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/base_template)
 * [Модули шаблонов](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/base_template_module)
 * [Состав шаблонов](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/template_content)
+* [Описание форм](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/forms)
 * [Логика работы](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/logic)
