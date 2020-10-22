@@ -1,3 +1,5 @@
+![team_logo](https://github.com/Aspirants-FS-FE/supporting/blob/master/photo_2020-10-22%2019.26.43.jpeg)
+
 ## Функциональные требования к фронтенд и бэкэнд частям
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/functional)
 
