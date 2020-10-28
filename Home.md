@@ -10,6 +10,10 @@
 
 [Ссылка](https://editor.ponyorm.com/user/immortal4651/sh_db/designer)
 
+## Описание API
+
+[Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/API-of-sheduler)
+
 ## Основные шаблоны
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/base_template)
 
