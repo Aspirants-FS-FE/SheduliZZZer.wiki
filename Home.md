@@ -10,7 +10,7 @@
 
 [Ссылка](https://editor.ponyorm.com/user/immortal4651/sh_db/designer)
 
-## Описание API
+## Описание API Education Sсheduler
 
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/API-of-sheduler)
 
