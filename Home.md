@@ -4,7 +4,8 @@
 [Ссылка](https://github.com/Aspirants-FS-FE/SheduliZZZer/wiki/functional)
 
 ## Проект макета в Фигме
-[Ссылка](https://www.figma.com/file/SnjCRghtfexIzWcem45R4O/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5?node-id=0%3A1)
+* [Новый макет](https://www.figma.com/file/QumDMRczmZFws6xB6GHflw/%D0%9C%D0%B0%D0%BA%D0%B5%D1%82-%D0%9F%D1%80%D0%BE%D0%B1%D0%B0_SheduliZZZer?node-id=0%3A1)
+* [Первый макет](https://www.figma.com/file/SnjCRghtfexIzWcem45R4O/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5?node-id=0%3A1)
 
 ## Схема организации базы данных
 
