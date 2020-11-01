@@ -16,7 +16,7 @@
 
 ## Получение аватарки преподавателя
 
-**/images/getImageByName?name=Владимир Чебукин**
+**https://programming-scheduler.herokuapp.com/images/getImageByName?name=Владимир Чебукин**
 
 ## Получение закреплённых лекций
 
